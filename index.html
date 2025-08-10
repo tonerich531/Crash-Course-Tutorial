@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony Richardson</title>
+    <script src="app.js"></script>
+    <script src="https://kit.fontawesome.com/1d7fc8e2b1.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section id="landing-page">
+        <nav>
+            <figure>
+                <img id="personal-logo" src="assets/logo.svg" alt="">
+            </figure>
+            <ul class="nav__link--list">
+                <li class="nav__link">
+                    <a href="" class="
+                    nav__link--anchor
+                    link__hover-effect
+                    link__hover-effect--black
+                    ">About</a>
+                </li>
+                <li class="nav__link">
+                    <a href="" class="
+                    nav__link--anchor
+                    link__hover-effect
+                    link__hover-effect--black
+                    ">Project</a>
+                </li>
+                <li class="nav__link">
+                    <a href="" class="
+                    nav__link--anchor
+                    link__hover-effect
+                    link__hover-effect--black
+                    ">Contact</a>
+                </li>
+                <li class="nav__link">
+                    <a href="" class="
+                    nav__link--anchor
+                    link__hover-effect
+                    link__hover-effect--black
+                    click
+                    "><i class="fas fa-adjust"></i></a>
+                </li>
+            </ul>
+        </nav>
+        <header class="header">
+            <div class="header__content">
+                <h1 class="title">Hey</h1>
+                <h class="title orange">I'm Anthony
+                </h>
+                <p class="header__para">I am a <b class="orange">Frontend Software Engineer</b> looking for experince in the industry
+                    <br>
+                    Here is a bit more about <b class="orange">me.</b>
+                </p>                
+            </div>
+            <div class="social__list">
+                <a href="" class="social__link click" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="" class="social__link click" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="" class="social__link click" target="_blank">
+                    <i class="fas fa-file-pdf"></i>
+                </a>
+            </div>
+
+        </header>
+        <button class="mail__btn click">
+            <i class="fas fa-envelope"></i>
+        </button>
+        <a href="#projects" class="scroll">
+            <div class="scroll__icon click"></div>
+        </a>
+        <div class="modal">
+            <div class="modal__half modal__about">
+                <h3 class="modal__title">Here's a bit about me</h3>
+                <h4 class="modal__sub-title modal__sub-title--about">Frontend Software Engineer</h4>
+                <p class="modal__para">
+                    I am new to the coding industry and looking to gain experience.
+                    <br>
+                    I currently work on hard engineering projects </p>
+                <div class="modal__languages">
+                    <figure class="modal__language">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png" class="modal__language--img" alt="">
+                    </figure>
+                    <span class="language__name">HTML</span>
+                    <figure class="modal__language">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png" class="modal__language--img"  alt="CSS Logo/" alt="">
+                    </figure>
+                    <span class="language__name">HTML</span>
+                    <figure class="modal__language">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png/" class="modal__language--img"  alt="">
+                    </figure>
+                    <span class="language__name">HTML</span>
+                    <figure class="modal__language">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/typescript-3521774-2945272.png/" class="modal__language--img"  alt="">
+                    </figure>
+                    <span class="language__name">HTML</span>
+                </div>
+            </div>
+            <div class="modal__half modal__contact">
+                <h3 class="modal__title modal__title--contact">
+                    Let's have a chat
+                </h3>
+                <h4 class="modal__title modal__title--contact">
+                    I'm currently available for new opportunities
+                </h4>
+                <form id="contact__form" action="" onsubmit="contact()">
+                    <div class="form__item">
+                        <label  class="form__item--label" for="name">Name</label>
+                        <input class="input" name="user_name" type="text" required></input>
+                    </div>
+                    <div class="form__item">
+                        <label  class="form__item--label">Email</label>
+                        <input class="input" name="user_email" type="text" required></input>
+                    </div>
+                    <div class="form__item">
+                        <label  class="form__item--label">Message</label>
+                        <input class="input" name="message" type="text" required></input>
+                    </div>
+                    <button id="contact__submit" class="form__submit">
+                        Send it My way
+                    </button>
+                </form>
+                <div class="modal__overlay modal__overlay--loading">
+                    <i class="fas fa-spinner"></i>                     
+                </div>
+                <div class="modal__overlay modal__overlay--success">
+                    Thanks for the message! Looking forward to speaking with you soon
+                </div>
+                <i class="fas fa-times modal__exit click"></i>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <div class="container">
+            <div class="row">
+                <h1 class="section__title">
+                    Here are some of my <b class="orange">projects</b>
+                </h1>
+                <ul class="project__list">
+                    <li class="project">
+                        <div class="project__wrapper">
+                            <img src="assets/blinker mockup.png" class="project__img" alt="">
+                            <div class="project__wrapper--bg"></div>
+                            <div class="project__description">
+                                <h3 class="project__decription--title">
+                                    Car Sales Project
+                                </h3>
+                                <h4 class="project__description--sub-title">
+                                    HTML, CSS, Java, Vue, Vuex
+                                </h4>
+                                <p class="project__description__para">
+                                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis ducimus accusamus ratione at, ea saepe laudantium? Dolor nam tenetur illum rem eos provident delectus aperiam.
+                                </p>
+                                <div class="project__description--links">
+                                    <a href="#" class="project__description--link">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="project__description--link">
+                                        <i class="fab fa-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__wrapper">
+                            <img src="assets/blinker mockup.png" class="project__img" alt="">
+                            <div class="project__wrapper--bg"></div>
+                            <div class="project__description">
+                                <h3 class="project__decription--title">
+                                    Car Sales Project
+                                </h3>
+                                <h4 class="project__description--sub-title">
+                                    HTML, CSS, Java, Vue, Vuex
+                                </h4>
+                                <p class="project__description__para">
+                                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis ducimus accusamus ratione at, ea saepe laudantium? Dolor nam tenetur illum rem eos provident delectus aperiam.
+                                </p>
+                                <div class="project__description--links">
+                                    <a href="#" class="project__description--link">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="project__description--link">
+                                        <i class="fab fa-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__wrapper">
+                            <img src="assets/blinker mockup.png" class="project__img" alt="">
+                            <div class="project__wrapper--bg"></div>
+                            <div class="project__description">
+                                <h3 class="project__decription--title">
+                                    Car Sales Project
+                                </h3>
+                                <h4 class="project__description--sub-title">
+                                    HTML, CSS, Java, Vue, Vuex
+                                </h4>
+                                <p class="project__description__para">
+                                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis ducimus accusamus ratione at, ea saepe laudantium? Dolor nam tenetur illum rem eos provident delectus aperiam.
+                                </p>
+                                <div class="project__description--links">
+                                    <a href="#" class="project__description--link">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="project__description--link">
+                                        <i class="fas fa-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="row footer__row">
+                <figure>
+                    <img src="assets/logo.svg" class="footer__logo--img" alt="">
+                </figure>
+                <div class="footer__social--list">
+                    <a href="#" class="
+                    footer__social--link
+                    link__hover-effect                
+                    link__hover-effect--white                
+                    ">
+                    GitHub
+                    </a>
+                    <a href="#" class="
+                    footer__social--link
+                    link__hover-effect                
+                    link__hover-effect--white                
+                    ">
+                    LinkedIn
+                    </a>
+                    <a href="#" class="
+                    footer__social--link
+                    link__hover-effect                
+                    link__hover-effect--white                
+                    ">
+                    Email
+                    </a>
+                    <a href="#" class="
+                    footer__social--link
+                    link__hover-effect                
+                    link__hover-effect--white                
+                    ">
+                    Resume
+                    </a>
+                </div>
+                <div class="footer__copyright">
+                 copyright &copy; 2025 Anthony Richardson
+                </div>
+           <div>
+        </div>
+    </footer>
+</body>
+</html>
